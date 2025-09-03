@@ -1,0 +1,52 @@
+# --- Python 編譯與快取 ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- 虛擬環境 / 環境檔 ---
+.venv/
+venv/
+ENV/
+.env
+.env.*
+.python-version
+
+# --- 建置與發佈產物 ---
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# --- 測試 / 型檢 / 覆蓋率 ---
+.pytest_cache/
+.tox/
+.mypy_cache/
+.pyre/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+
+# --- Lint / 工具快取 ---
+.ruff_cache/
+.pylint.d/
+.pytype/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- IDE / 編輯器 ---
+.vscode/
+.idea/
+
+# --- OS 垃圾檔 ---
+.DS_Store
+Thumbs.db
+
+# --- 日誌 ---
+*.log
+
+# ---（可選）臨時輸出與實驗資料夾---
+# data/tmp/
+# outputs/
+# runs/
