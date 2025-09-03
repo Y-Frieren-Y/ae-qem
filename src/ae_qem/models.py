@@ -18,30 +18,23 @@ class Autoencoder:
     The simple ``mitigate`` method is for interal use. For
     researchers requiring for more flexible usage should use
     the ``model`` attribute directly.
-    
+
     Attributes
     ----------
-    model : Model
-        The autoencoder model, which is also called Original 
-        Model, in our thesis.
+    model_path : str
+        The location of .keras file. The file contains only 
+        the structure of our autoencoder.
+    chkpoint_name : str
+        The name of checkpoint. The naming rule follows by the 
+        name of the train dataset, and the default checkpoint is F.
     """
     def __init__(
-            self, 
+            self,
             model_path: str = str(data_path/"data/models/"),
-            chkpoint_name: str = "F" 
+            chkpoint_name: str = "F"
     ):
-        """
-        Load our autoencoder model eagerly.
+    """ Load our autoencoder model eagerly. """
 
-        Parameters
-        ----------
-        model_path : str
-            The location of .keras file. The file contains only 
-            the structure of our autoencoder.
-        chkpoint_name : str
-            The name of checkpoint. The naming rule follows by the 
-            name of the train dataset, and the default checkpoint is F.
-        """
         print("Loading our autoencoder model...")
         try: # Keras file might be different when saving via v2 or v3 keras SDK.
             self.model = load_model(
