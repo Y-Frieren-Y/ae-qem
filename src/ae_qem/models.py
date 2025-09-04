@@ -33,7 +33,7 @@ class Autoencoder:
             model_path: str = str(data_path/"data/models/"),
             chkpoint_name: str = "F"
     ):
-    """ Load our autoencoder model eagerly. """
+        """ Load our autoencoder model eagerly. """
 
         print("Loading our autoencoder model...")
         try: # Keras file might be different when saving via v2 or v3 keras SDK.

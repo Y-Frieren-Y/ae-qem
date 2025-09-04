@@ -21,7 +21,7 @@ pip install ae-qem
 
 ## Input your first quantum circuit!
 
-**Step 1.** Create your own circuit.
+**Step 1.** Create your own **four-qubit** circuit.
 
 ```python
 from qiskit import QuantumCircuit
